@@ -8,9 +8,9 @@
 </div>
 
 - I’m currently working on **... project**
-- Currently learning **AI**
+- Currently learning **Asian Intelligent**
 - Looking for help with **backend service**
-- Reach me **fuzzyfox145gmail.com** -
+- Reach me **uia** -
 - Fun fact **I think i still missing something !**
 - MY QUOTE : **Just chill!.**
 
